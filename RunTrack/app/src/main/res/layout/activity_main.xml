@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#101B18" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RUNTRACK" android:textColor="#A7D7B5" android:textStyle="bold" android:textSize="14sp" />
+    <TextView android:id="@+id/distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="0.00 km" android:textColor="#FFFFFF" android:textSize="42sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="12dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:padding="8dp">
+        <TextView android:id="@+id/time" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="00:00:00\nTIME" android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center" />
+        <TextView android:id="@+id/pace" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="--:--\nMIN/KM" android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center" />
+    </LinearLayout>
+    <org.osmdroid.views.MapView android:id="@+id/map" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ready · GPS waiting" android:textColor="#A7D7B5" android:gravity="center" android:padding="8dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/start" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="START" />
+        <Button android:id="@+id/stop" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="FINISH" android:enabled="false" />
+    </LinearLayout>
+    <TextView android:id="@+id/history" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No saved runs yet" android:textColor="#D8E5DE" android:textSize="12sp" android:padding="8dp" />
+</LinearLayout>
